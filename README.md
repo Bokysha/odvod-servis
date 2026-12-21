@@ -1,96 +1,37 @@
-📄 README (English)
-Odvod Servis
+# Odvod Servis
 
-Odvod Servis is a plumbing service website built with Next.js, showcasing emergency interventions, professional repair services, and reliable craftsmanship.
-🚀 Getting Started
+## Project Overview
 
-Install dependencies and start the development server:
+Odvod Servis is a responsive website developed for a professional plumbing service business. The website is designed to present the company's services, highlight its expertise, and provide visitors with clear information about available plumbing solutions.
 
-npm install
-npm run dev
-# or
-yarn dev
+The project focuses on creating a modern, user-friendly interface that allows potential customers to explore the offered services and easily find relevant information about professional plumbing assistance and emergency interventions.
 
-Then open http://localhost:3000 in your browser.
-🛠 Technologies Used
+## Features
 
-    Next.js 15 (App Router)
+- **Service Presentation** – Structured presentation of plumbing services and available solutions.
+- **Responsive Design** – Layout optimized for desktop, tablet, and mobile devices.
+- **Modern User Interface** – Clean and intuitive design focused on usability and accessibility.
+- **Reusable Components** – Modular component structure for better code organization and maintainability.
+- **Custom Styling** – Consistent visual appearance using Material UI styling utilities.
 
-    React
+## Technologies Used
 
-    TypeScript
+- **Next.js 15** – React framework using the App Router architecture.
+- **React** – Library for building interactive user interfaces.
+- **TypeScript** – Static typing for improved code reliability and maintainability.
+- **Material UI (MUI)** – UI component library used for interface elements and layout.
+- **MUI Grid v2** – Responsive grid system for page structure and layout.
+- **MUI styled()** – Component-level styling and customization.
 
-    Material UI (MUI)
+## Project Structure
 
-    Responsive design with MUI Grid v2
+- `app/` – Application routes, pages, and layouts based on the Next.js App Router.
+- `components/` – Reusable UI components used throughout the application.
+- `public/` – Static assets, including images and other publicly accessible files.
+- `styles/` – Global styling and additional style definitions.
 
-    Styled components with MUI's styled()
+## Project Goals
 
-🧰 Project Structure
+The main goal of the project was to develop a professional online presence for a plumbing service business, combining a clear presentation of services with a responsive design and a maintainable component-based architecture.
 
-    app/ – App router-based structure
-
-    components/ – Reusable UI components
-
-    public/ – Static assets like images
-
-    styles/ – Global styles (if needed)
-
-🧪 Development
-
-Edit any file in the app/ directory, and the page will auto-update thanks to Next.js hot reloading.
-📦 Deployment
-
-You can deploy this app to Vercel:
-
-Deploy with Vercel
-
-Or check Next.js deployment docs for custom deployment setups.
-📄 README (Srpski)
-Odvod Servis
-
-Odvod Servis je veb aplikacija za vodoinstalaterske usluge, izrađena pomoću Next.js. Sajt prikazuje profesionalne usluge, hitne intervencije i pouzdane vodoinstalaterske radove.
-🚀 Pokretanje Projekta
-
-Instaliraj zavisnosti i pokreni razvojni server:
-
-npm install
-npm run dev
-# ili
-yarn dev
-
-Otvorite http://localhost:3000 u svom brauzeru.
-🛠 Korišćene Tehnologije
-
-    Next.js 15 (App Router)
-
-    React
-
-    TypeScript
-
-    Material UI (MUI)
-
-    Responzivan dizajn pomoću MUI Grid v2
-
-    Stilizacija pomoću MUI styled() funkcije
-
-🧰 Struktura Projekta
-
-    app/ – App Router struktura
-
-    components/ – Ponovno iskoristivi UI komponenti
-
-    public/ – Staticki fajlovi (slike, ikone)
-
-    styles/ – Globalni stilovi (ako su potrebni)
-
-🧪 Razvoj
-
-Izmeni bilo koji fajl u app/ direktorijumu, i stranica će se automatski ažurirati zahvaljujući hot reload-u.
-📦 Deploy
-
-Aplikaciju možeš deploy-ovati na Vercel:
-
-Deploy na Vercel
-
-Ili pogledaj Next.js deploy dokumentaciju za druge opcije.
+The application emphasizes usability, visual consistency, and adaptability across different screen sizes.
